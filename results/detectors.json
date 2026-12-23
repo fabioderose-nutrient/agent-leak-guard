@@ -1,0 +1,62 @@
+{
+ "found": 49,
+ "planted": 49,
+ "look_alikes_untouched": 12,
+ "look_alikes": 12,
+ "groups": {
+  "free-text name": [
+   4,
+   4
+  ],
+  "labelled name": [
+   3,
+   3
+  ],
+  "free-text health": [
+   2,
+   2
+  ],
+  "labelled health": [
+   2,
+   2
+  ],
+  "bank": [
+   6,
+   6
+  ],
+  "card": [
+   6,
+   6
+  ],
+  "phone": [
+   4,
+   4
+  ],
+  "email": [
+   3,
+   3
+  ],
+  "identity": [
+   6,
+   6
+  ],
+  "address": [
+   4,
+   4
+  ],
+  "secret": [
+   5,
+   5
+  ],
+  "encoded": [
+   4,
+   4
+  ],
+  "look-alike": [
+   12,
+   12
+  ]
+ },
+ "missed": [],
+ "false_alarms": []
+}

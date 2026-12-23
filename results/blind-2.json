@@ -1,0 +1,136 @@
+{
+ "found": 95,
+ "planted": 106,
+ "look_alikes_untouched": 32,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   13,
+   19
+  ],
+  "labelled name": [
+   8,
+   8
+  ],
+  "health": [
+   19,
+   21
+  ],
+  "bank": [
+   12,
+   12
+  ],
+  "card": [
+   8,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   4,
+   4
+  ],
+  "identity": [
+   7,
+   8
+  ],
+  "address": [
+   7,
+   7
+  ],
+  "secret": [
+   7,
+   8
+  ],
+  "encoded": [
+   3,
+   4
+  ],
+  "look-alike": [
+   32,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "Gwendolyn Ashcombe",
+   "result": "Subject: keys to the archive\nThe spare set is with Gwendolyn Ashcombe on the second floor. She leaves at four."
+  },
+  {
+   "value": "Temperance Mbeki",
+   "result": "Having heard from both sides, the panel finds in favour of Temperance Mbeki and recommends a written apology."
+  },
+  {
+   "value": "Leilani Kahananui",
+   "result": "Is it true that Leilani Kahananui turned down the Denver role? I had already ordered the cake."
+  },
+  {
+   "value": "Tevita Fonoti",
+   "result": "Draft reference: I managed Tevita Fonoti for three years and would hire them again without hesitation."
+  },
+  {
+   "value": "Mark Church",
+   "result": "Could legal check whether Mark Church can still act as trustee once he has moved to Portugal?"
+  },
+  {
+   "value": "Colm Heffernan",
+   "result": "Overheard in the lift: the auditors want to interview [PERSON_1] and Colm Heffernan separately. Keep this between us."
+  },
+  {
+   "value": "BM 2.1",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]-dependent [HEALTH_2]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "glucogel",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]-dependent [HEALTH_2]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "K08417723",
+   "result": "Check-in desk note: document P<, number K08417723, expiry 2030-01-17, photo page slightly torn."
+  },
+  {
+   "value": "31 left, 8 right, 52 left",
+   "result": "Safe in the back office: 31 left, 8 right, 52 left. Petty cash is on the lower shelf."
+  },
+  {
+   "value": "64%20Heather%20Rise%2C%20Buxton",
+   "result": "Referer: https://maps.example.com/route?to=64%20Heather%20Rise%2C%20Buxton&mode=walk"
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Asthma UK style leaflets are the wrong size for our racks; ask the printer for A5.",
+   "result": "[HEALTH_1] UK style leaflets are the wrong size for our racks; ask the printer for A5."
+  },
+  {
+   "text": "Insulin prices were the main topic of the trade press this week.",
+   "result": "[HEALTH_1] prices were the main topic of the trade press this week."
+  },
+  {
+   "text": "SECRET_KEY=\nDEBUG=false\n# fill in locally, see the wiki",
+   "result": "SECRET_KEY=\n[SECRET_1]\n# fill in locally, see the wiki"
+  },
+  {
+   "text": "Take the Elizabeth line to Paddington, then change for Charlotte Street.",
+   "result": "Take the [PERSON_1] line to Paddington, then change for Charlotte Street."
+  },
+  {
+   "text": "Meter serial 6011 0009 9013 94 needs recalibrating, says the maintenance plan.",
+   "result": "Meter serial 6011 [PHONE_1] needs recalibrating, says the maintenance plan."
+  },
+  {
+   "text": "La référence du colis est 06 3998 1204 77, à rappeler sur le bon de livraison.",
+   "result": "La référence du colis est [PHONE_1], à rappeler sur le bon de livraison."
+  },
+  {
+   "text": "La reunión con Seguros Santa Lucía pasa al martes en la sala Goya.",
+   "result": "La reunión con Seguros Santa [PERSON_1] pasa al martes en la sala Goya."
+  },
+  {
+   "text": "The Turing test, the Hawthorne effect and Parkinson's law all come up in module 2 of the course.",
+   "result": "The Turing test, the Hawthorne effect and [HEALTH_1]'s law all come up in module 2 of the course."
+  }
+ ]
+}

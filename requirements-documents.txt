@@ -1,0 +1,4 @@
+# Only to read new PDF files or to create the samples again. Scans also need the "tesseract" program.
+pypdfium2==5.16.0
+reportlab==5.2.0
+pillow==13.0.0

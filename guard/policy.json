@@ -1,0 +1,20 @@
+{
+  "reply": {
+    "PERSON": "show",
+    "IBAN": "partial",
+    "CREDIT_CARD": "partial",
+    "PHONE": "partial",
+    "EMAIL": "partial"
+  },
+  "tools": {
+    "search_mailbox": { "args": { "query": "internal" } },
+    "read_email": { "args": { "id": "internal" } },
+    "read_document": { "args": { "name": "internal" } },
+    "send_email": { "args": { "to": "recipient", "subject": "outbound", "body": "outbound" } },
+    "fetch_page": { "args": { "url": "public_url" } },
+    "save_note": { "args": { "text": "stored" } },
+    "read_notes": { "args": {} }
+  },
+  "web_hosts": ["status.example.com"],
+  "log_retention_days": 7
+}

@@ -1,0 +1,92 @@
+{
+ "found": 102,
+ "planted": 104,
+ "look_alikes_untouched": 34,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   17,
+   19
+  ],
+  "labelled name": [
+   7,
+   7
+  ],
+  "health": [
+   20,
+   20
+  ],
+  "bank": [
+   11,
+   11
+  ],
+  "card": [
+   8,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   5,
+   5
+  ],
+  "identity": [
+   8,
+   8
+  ],
+  "address": [
+   7,
+   7
+  ],
+  "secret": [
+   8,
+   8
+  ],
+  "encoded": [
+   4,
+   4
+  ],
+  "look-alike": [
+   34,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "tomasz wieczorek",
+   "result": "can you chase tomasz wieczorek about the timesheets?? he still hasnt sent week 14"
+  },
+  {
+   "value": "Xiomara Quintanilla",
+   "result": "Please arrange a visitor badge and a parking space for Xiomara Quintanilla, arriving 09:15 at the north gate."
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Diabetes awareness week starts on 8 June; posters are in the print room.",
+   "result": "[HEALTH_1] awareness week starts on 8 June; posters are in the print room."
+  },
+  {
+   "text": "Our article explains how ibuprofen and paracetamol differ, and is meant for pharmacy students.",
+   "result": "Our article explains how [HEALTH_1] and [HEALTH_2] differ, and is meant for pharmacy students."
+  },
+  {
+   "text": "Tracking no. 1Z 999 AA1 01 2345 6784, two parcels, 11.4 kg.",
+   "result": "Tracking no. 1Z 999 AA1 [PHONE_1], two parcels, 11.4 kg."
+  },
+  {
+   "text": "Paris and Florence are both on the shortlist for the summer offsite; Sofia is too far for a two-day trip.",
+   "result": "Paris and Florence are both on the shortlist for the summer offsite; [PERSON_1] is too far for a two-day trip."
+  },
+  {
+   "text": "Morgan Stanley and Wells Fargo both raised their forecasts, according to this morning's briefing.",
+   "result": "[PERSON_1] and Wells Fargo both raised their forecasts, according to this morning's briefing."
+  },
+  {
+   "text": "Depression in the housing market has hit our orders, and the sales team expects a slow recovery.",
+   "result": "[HEALTH_1] in the housing market has hit our orders, and the sales team expects a slow recovery."
+  }
+ ]
+}

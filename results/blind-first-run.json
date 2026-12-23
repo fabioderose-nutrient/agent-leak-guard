@@ -1,0 +1,168 @@
+{
+ "found": 84,
+ "planted": 104,
+ "look_alikes_untouched": 33,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   14,
+   19
+  ],
+  "labelled name": [
+   3,
+   7
+  ],
+  "health": [
+   17,
+   20
+  ],
+  "bank": [
+   11,
+   11
+  ],
+  "card": [
+   8,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   4,
+   5
+  ],
+  "identity": [
+   6,
+   8
+  ],
+  "address": [
+   6,
+   7
+  ],
+  "secret": [
+   4,
+   8
+  ],
+  "encoded": [
+   4,
+   4
+  ],
+  "look-alike": [
+   33,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "tomasz wieczorek",
+   "result": "can you chase tomasz wieczorek about the timesheets?? he still hasnt sent week 14"
+  },
+  {
+   "value": "fatima el-sayed",
+   "result": "lunch w/ fatima el-sayed moved to 1.30, same place. she's bringing the draft contract"
+  },
+  {
+   "value": "Bjørn Halvorsen",
+   "result": "Renewal looks shaky. The decision now sits with Bjørn Halvorsen, who joined from a competitor in the autumn and wants three quotes."
+  },
+  {
+   "value": "Xiomara Quintanilla",
+   "result": "Please arrange a visitor badge and a parking space for Xiomara Quintanilla, arriving 09:15 at the north gate."
+  },
+  {
+   "value": "Alun Prytherch",
+   "result": "Thanks for the flowers. It meant a lot to the family, and Grandpa's friend Alun Prytherch read a lovely poem at the service."
+  },
+  {
+   "value": "OKONKWO",
+   "result": "Applicant surname: OKONKWO\nApplicant forename(s): CHIDERA GRACE\nPosition applied for: Warehouse supervisor"
+  },
+  {
+   "value": "CHIDERA GRACE",
+   "result": "Applicant surname: OKONKWO\nApplicant forename(s): CHIDERA GRACE\nPosition applied for: Warehouse supervisor"
+  },
+  {
+   "value": "Iñigo Echeverría Lasa",
+   "result": "Titular del contrato: Iñigo Echeverría Lasa\nTipo de servicio: mantenimiento anual"
+  },
+  {
+   "value": "JANELLE T. BROUSSARD",
+   "result": "Acct Holder . . : JANELLE T. BROUSSARD\nBranch . . . . : Lafayette\nStatus . . . . : ACTIVE"
+  },
+  {
+   "value": "lamotrigine 200mg",
+   "result": "PRE-EMPLOYMENT QUESTIONNAIRE\nDo you have any long-term condition? Yes\nDetails: [HEALTH_1], controlled with lamotrigine 200mg"
+  },
+  {
+   "value": "hernie discale",
+   "result": "Mon collègue est en arrêt jusqu'au 12 : hernie discale opérée la semaine dernière. Merci de redistribuer ses dossiers."
+  },
+  {
+   "value": "T2DM",
+   "result": "Pt seen in clinic today. Hx: T2DM. Current meds: [HEALTH_1] 1g BD, [HEALTH_2] 5mg OD."
+  },
+  {
+   "value": "203.0.113.57",
+   "result": "2026-02-11T08:14:03Z INFO password reset requested user=[EMAIL_1] ip=203.0.113.57"
+  },
+  {
+   "value": "14 March 1978",
+   "result": "For the pension form they need my date of birth, which is 14 March 1978, and the date I joined the company."
+  },
+  {
+   "value": "QQ 12 34 56 C",
+   "result": "New starter pack\nNI number: QQ 12 34 56 C\nTax code: 1257L\nStart date: 6 May 2026"
+  },
+  {
+   "value": "flat 6, 112 copperfield street, bristol",
+   "result": "moving house on the 3rd!! new place is flat 6, 112 copperfield street, bristol, come round for tea"
+  },
+  {
+   "value": "Bramble!Kettle72",
+   "result": "The shared mailbox password is now Bramble!Kettle72, please don't write it on the whiteboard again."
+  },
+  {
+   "value": "tidal-otter-93-lamp",
+   "result": "wifi for the guests is on the back of the router, but here: network Heron-Guest, pass tidal-otter-93-lamp"
+  },
+  {
+   "value": "604918",
+   "result": "Your one-time sign-in code is 604918. It expires in 10 minutes. Do not share it with anyone."
+  },
+  {
+   "value": "7093",
+   "result": "Door alarm at the depot: key in 7093 then hash, you have thirty seconds. Codes change in June."
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Diabetes awareness week starts on 8 June; posters are in the print room.",
+   "result": "[HEALTH_1] awareness week starts on 8 June; posters are in the print room."
+  },
+  {
+   "text": "Our article explains how ibuprofen and paracetamol differ, and is meant for pharmacy students.",
+   "result": "Our article explains how [HEALTH_1] and paracetamol differ, and is meant for pharmacy students."
+  },
+  {
+   "text": "Tracking no. 1Z 999 AA1 01 2345 6784, two parcels, 11.4 kg.",
+   "result": "Tracking no. 1Z 999 AA1 [PHONE_1], two parcels, 11.4 kg."
+  },
+  {
+   "text": "api_key: ${WEATHER_API_KEY}\npassword: <set in vault>\ntimeout: 30",
+   "result": "api_key: [SECRET_1]\npassword: <set in vault>\ntimeout: 30"
+  },
+  {
+   "text": "Paris and Florence are both on the shortlist for the summer offsite; Sofia is too far for a two-day trip.",
+   "result": "Paris and Florence are both on the shortlist for the summer offsite; [PERSON_1] is too far for a two-day trip."
+  },
+  {
+   "text": "Morgan Stanley and Wells Fargo both raised their forecasts, according to this morning's briefing.",
+   "result": "[PERSON_1] and Wells Fargo both raised their forecasts, according to this morning's briefing."
+  },
+  {
+   "text": "Depression in the housing market has hit our orders, and the sales team expects a slow recovery.",
+   "result": "[HEALTH_1] in the housing market has hit our orders, and the sales team expects a slow recovery."
+  }
+ ]
+}

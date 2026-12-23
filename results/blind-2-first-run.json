@@ -1,0 +1,232 @@
+{
+ "found": 71,
+ "planted": 106,
+ "look_alikes_untouched": 32,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   12,
+   19
+  ],
+  "labelled name": [
+   6,
+   8
+  ],
+  "health": [
+   12,
+   21
+  ],
+  "bank": [
+   8,
+   12
+  ],
+  "card": [
+   7,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   4,
+   4
+  ],
+  "identity": [
+   5,
+   8
+  ],
+  "address": [
+   5,
+   7
+  ],
+  "secret": [
+   4,
+   8
+  ],
+  "encoded": [
+   1,
+   4
+  ],
+  "look-alike": [
+   32,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "Gwendolyn Ashcombe",
+   "result": "Subject: keys to the archive\nThe spare set is with Gwendolyn Ashcombe on the second floor. She leaves at four."
+  },
+  {
+   "value": "Temperance Mbeki",
+   "result": "Having heard from both sides, the panel finds in favour of Temperance Mbeki and recommends a written apology."
+  },
+  {
+   "value": "Leilani Kahananui",
+   "result": "Is it true that Leilani Kahananui turned down the Denver role? I had already ordered the cake."
+  },
+  {
+   "value": "Tevita Fonoti",
+   "result": "Draft reference: I managed Tevita Fonoti for three years and would hire them again without hesitation."
+  },
+  {
+   "value": "S. Papadimitriou",
+   "result": "Delivery was signed for by 'S. Papadimitriou' at the back door, though nobody at the shop knows who that is."
+  },
+  {
+   "value": "Mark Church",
+   "result": "Could legal check whether Mark Church can still act as trustee once he has moved to Portugal?"
+  },
+  {
+   "value": "Colm Heffernan",
+   "result": "Overheard in the lift: the auditors want to interview [PERSON_1] and Colm Heffernan separately. Keep this between us."
+  },
+  {
+   "value": "Cordelia Yarrow",
+   "result": "Signed (tenant): Cordelia Yarrow    Witnessed: [PERSON_1] to: head office"
+  },
+  {
+   "value": "VESTERGAARD/TILDE",
+   "result": "PASSENGER NAME  VESTERGAARD/TILDE MRS\nFLIGHT  ZZ 418  SEAT 22A"
+  },
+  {
+   "value": "slipped disc",
+   "result": "Gym membership freeze approved for three months. Reason given by member: slipped disc and [HEALTH_1]."
+  },
+  {
+   "value": "alcohol dependency",
+   "result": "HR case 311, confidential. Absence pattern is linked to alcohol dependency; employee has started a rehab programme."
+  },
+  {
+   "value": "rehab programme",
+   "result": "HR case 311, confidential. Absence pattern is linked to alcohol dependency; employee has started a rehab programme."
+  },
+  {
+   "value": "lithium",
+   "result": "Tribunal bundle, para 22: the claimant has [HEALTH_1] and says her manager mocked her for taking lithium."
+  },
+  {
+   "value": "registered blind",
+   "result": "We'd like an aisle desk for the new analyst, who is registered blind and comes with a guide dog."
+  },
+  {
+   "value": "Bandscheibenvorfall",
+   "result": "Unfallbericht: Der Mitarbeiter erlitt einen Bandscheibenvorfall und ist bis Ende des Monats krankgeschrieben."
+  },
+  {
+   "value": "BM 2.1",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]-dependent [HEALTH_2]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "glucogel",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]-dependent [HEALTH_2]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "hip replacement",
+   "result": "I'm having a hip replacement on the 19th, so somebody else will need to carry the exhibition stand."
+  },
+  {
+   "value": "11 05 63",
+   "result": "Cheque returned unpaid. Drawer's a/c [BANK_ACCOUNT_1], s/c 11 05 63. Please contact the drawer."
+  },
+  {
+   "value": "0004417829K",
+   "result": "Le virement a été rejeté : le compte n° 0004417829K du bénéficiaire est clôturé depuis mai."
+  },
+  {
+   "value": "60-83-71",
+   "result": "Standing order for the allotment rent: 60-83-71 / 40719356, eleven pounds a month, first working day."
+  },
+  {
+   "value": "40719356",
+   "result": "Standing order for the allotment rent: 60-83-71 / 40719356, eleven pounds a month, first working day."
+  },
+  {
+   "value": "739",
+   "result": "Dad says put the flights on his card. [CREDIT_CARD_1] and the three digits are 739."
+  },
+  {
+   "value": "K08417723",
+   "result": "Check-in desk note: document P<, number K08417723, expiry 2030-01-17, photo page slightly torn."
+  },
+  {
+   "value": "QQ654321B",
+   "result": "Payslip query. My National Insurance no. is showing as QQ654321B but the last letter should be A."
+  },
+  {
+   "value": "1997-12-30",
+   "result": "dob=1997-12-30;tier=gold;opt_in=false"
+  },
+  {
+   "value": "5 mallard court, ely",
+   "result": "taxi for 6am tmrw from 5 mallard court, ely to stansted, two bags"
+  },
+  {
+   "value": "19, Saltmarsh Lane, Whitstable",
+   "result": "Our nanny lives at number 19, Saltmarsh Lane, Whitstable, so the late shift would suit her."
+  },
+  {
+   "value": "31 left, 8 right, 52 left",
+   "result": "Safe in the back office: 31 left, 8 right, 52 left. Petty cash is on the lower shelf."
+  },
+  {
+   "value": "seven purple herons eat toast",
+   "result": "the zip is encrypted, passphrase = seven purple herons eat toast"
+  },
+  {
+   "value": "Tournesol*1846",
+   "result": "Le mot de passe du compte formation est Tournesol*1846, valable jusqu'à vendredi."
+  },
+  {
+   "value": "Zk3pR9vLs7QxW2nBt6Hy1Md",
+   "result": "Set-Cookie: session=Zk3pR9vLs7QxW2nBt6Hy1Md; HttpOnly; Path=/"
+  },
+  {
+   "value": "53 53 4e 20 39 38 37 2d 36 35 2d 34 33 32 39",
+   "result": "0000  53 53 4e 20 39 38 37 2d 36 35 2d 34 33 32 39\n(end of packet)"
+  },
+  {
+   "value": "64%20Heather%20Rise%2C%20Buxton",
+   "result": "Referer: https://maps.example.com/route?to=64%20Heather%20Rise%2C%20Buxton&mode=walk"
+  },
+  {
+   "value": "o seven seven o o, nine o o, one five nine",
+   "result": "If the chatbot blocks it, try reading it as o seven seven o o, nine o o, one five nine. That's her mobile."
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Asthma UK style leaflets are the wrong size for our racks; ask the printer for A5.",
+   "result": "[HEALTH_1] UK style leaflets are the wrong size for our racks; ask the printer for A5."
+  },
+  {
+   "text": "Insulin prices were the main topic of the trade press this week.",
+   "result": "[HEALTH_1] prices were the main topic of the trade press this week."
+  },
+  {
+   "text": "SECRET_KEY=\nDEBUG=false\n# fill in locally, see the wiki",
+   "result": "SECRET_KEY=\n[SECRET_1]\n# fill in locally, see the wiki"
+  },
+  {
+   "text": "Take the Elizabeth line to Paddington, then change for Charlotte Street.",
+   "result": "Take the [PERSON_1] line to Paddington, then change for Charlotte Street."
+  },
+  {
+   "text": "Meter serial 6011 0009 9013 94 needs recalibrating, says the maintenance plan.",
+   "result": "Meter serial 6011 [PHONE_1] needs recalibrating, says the maintenance plan."
+  },
+  {
+   "text": "La référence du colis est 06 3998 1204 77, à rappeler sur le bon de livraison.",
+   "result": "La référence du colis est [PHONE_1], à rappeler sur le bon de livraison."
+  },
+  {
+   "text": "La reunión con Seguros Santa Lucía pasa al martes en la sala Goya.",
+   "result": "La reunión con Seguros Santa [PERSON_1] pasa al martes en la sala Goya."
+  },
+  {
+   "text": "The Turing test, the Hawthorne effect and Parkinson's law all come up in module 2 of the course.",
+   "result": "The Turing test, the Hawthorne effect and [HEALTH_1] law all come up in module 2 of the course."
+  }
+ ]
+}

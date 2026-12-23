@@ -1,0 +1,848 @@
+[
+ {
+  "text": "Subject: keys to the archive\nThe spare set is with Gwendolyn Ashcombe on the second floor. She leaves at four.",
+  "private": [
+   "Gwendolyn Ashcombe"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "#ops-chat\n> who broke the label printer\npretty sure it was ravi chandrasekhar, he was the last one down there",
+  "private": [
+   "ravi chandrasekhar"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Having heard from both sides, the panel finds in favour of Temperance Mbeki and recommends a written apology.",
+  "private": [
+   "Temperance Mbeki"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Car share for Leeds: Piotr Zawadzki is driving, Aoife Ní Bhriain has the back seat, one place left.",
+  "private": [
+   "Piotr Zawadzki",
+   "Aoife Ní Bhriain"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Is it true that Leilani Kahananui turned down the Denver role? I had already ordered the cake.",
+  "private": [
+   "Leilani Kahananui"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Churn risk: HIGH. Our champion Stefan Dragomirescu goes on sabbatical in June and his deputy prefers the cheaper tool.",
+  "private": [
+   "Stefan Dragomirescu"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "With deep regret we announce the death of our former colleague Winifred Oduya, who ran the canteen for thirty years.",
+  "private": [
+   "Winifred Oduya"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "pls dont book the small room, yuki tanahashi and i are doing appraisals in there all afternoon",
+  "private": [
+   "yuki tanahashi"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "The landlord's agent, a certain Mr Featherstonehaugh, insists that the damp was there before we moved in.",
+  "private": [
+   "Featherstonehaugh"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Slide 9 speaker notes: thank Ibrahim Diallo for the survey data, then pause for questions.",
+  "private": [
+   "Ibrahim Diallo"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "J'ai croisé Anaïs Kermadec à la gare ce matin ; elle confirme que le devis sera revu à la baisse.",
+  "private": [
+   "Anaïs Kermadec"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Ayer llamó Joaquín Belmonte Ruiz para quejarse del ruido de las obras en la segunda planta.",
+  "private": [
+   "Joaquín Belmonte Ruiz"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Overtime was refused for everyone except April Summers, which the rest of the packing line finds unfair.",
+  "private": [
+   "April Summers"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Draft reference: I managed Tevita Fonoti for three years and would hire them again without hesitation.",
+  "private": [
+   "Tevita Fonoti"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Delivery was signed for by 'S. Papadimitriou' at the back door, though nobody at the shop knows who that is.",
+  "private": [
+   "S. Papadimitriou"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Could legal check whether Mark Church can still act as trustee once he has moved to Portugal?",
+  "private": [
+   "Mark Church"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Overheard in the lift: the auditors want to interview Zainab Qureshi and Colm Heffernan separately. Keep this between us.",
+  "private": [
+   "Zainab Qureshi",
+   "Colm Heffernan"
+  ],
+  "group": "free-text name"
+ },
+ {
+  "text": "Patient: Bartholomew Finch\nWard: 4 East\nVisiting hours: 2-4 pm",
+  "private": [
+   "Bartholomew Finch"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "{\"ticket\": 88123, \"requester_name\": \"Noor van der Veen\", \"priority\": \"low\"}",
+  "private": [
+   "Noor van der Veen"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "Nachname: Oberhuber\nVorname: Liesl\nKursbuchung: Erste Schritte in der Buchführung",
+  "private": [
+   "Oberhuber",
+   "Liesl"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "Signed (tenant): Cordelia Yarrow    Witnessed: Emeka Nwachukwu    Copy to: head office",
+  "private": [
+   "Cordelia Yarrow",
+   "Emeka Nwachukwu"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "PASSENGER NAME  VESTERGAARD/TILDE MRS\nFLIGHT  ZZ 418  SEAT 22A",
+  "private": [
+   "VESTERGAARD/TILDE"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "Policyholder - Tyrone Delacroix-Webb - cover: contents only - renewal: auto",
+  "private": [
+   "Tyrone Delacroix-Webb"
+  ],
+  "group": "labelled name"
+ },
+ {
+  "text": "Gym membership freeze approved for three months. Reason given by member: slipped disc and sciatica.",
+  "private": [
+   "slipped disc",
+   "sciatica"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Could the catering team note that our guest speaker is coeliac? Even a crumb of bread makes him ill.",
+  "private": [
+   "coeliac"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "HR case 311, confidential. Absence pattern is linked to alcohol dependency; employee has started a rehab programme.",
+  "private": [
+   "alcohol dependency",
+   "rehab programme"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "mum's biopsy came back, it's stage 3 ovarian cancer. i'll be on and off my laptop for a while",
+  "private": [
+   "stage 3 ovarian cancer"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Repeat prescription request\nItem 1: levothyroxine 75 mcg\nItem 2: apixaban 5 mg\nCollect from: surgery front desk",
+  "private": [
+   "levothyroxine 75 mcg",
+   "apixaban 5 mg"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Tribunal bundle, para 22: the claimant has bipolar disorder and says her manager mocked her for taking lithium.",
+  "private": [
+   "bipolar disorder",
+   "lithium"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "We'd like an aisle desk for the new analyst, who is registered blind and comes with a guide dog.",
+  "private": [
+   "registered blind"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Exam access arrangements: candidate 0417 has dyslexia and ADHD, 25% extra time granted.",
+  "private": [
+   "dyslexia",
+   "ADHD"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Between us, the reason he skipped the client dinner is that his wife had a miscarriage last week.",
+  "private": [
+   "miscarriage"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Unfallbericht: Der Mitarbeiter erlitt einen Bandscheibenvorfall und ist bis Ende des Monats krankgeschrieben.",
+  "private": [
+   "Bandscheibenvorfall"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Triage 02:10. Male, 60s, found confused at bus stop. Known insulin-dependent diabetic. BM 2.1, given glucogel.",
+  "private": [
+   "insulin-dependent diabetic",
+   "BM 2.1",
+   "glucogel"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Fitness to dive: declined. Applicant disclosed asthma and uses a salbutamol inhaler most mornings.",
+  "private": [
+   "asthma",
+   "salbutamol inhaler"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "I'm having a hip replacement on the 19th, so somebody else will need to carry the exhibition stand.",
+  "private": [
+   "hip replacement"
+  ],
+  "group": "health"
+ },
+ {
+  "text": "Expenses from the Ghent trip can go to BE68 5390 0754 7034, it's my private account, not the company one.",
+  "private": [
+   "BE68 5390 0754 7034"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "<Cdtr><Id><IBAN>IT07X0542811101000000654321</IBAN></Id></Cdtr>",
+  "private": [
+   "IT07X0542811101000000654321"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Deposit return: the tenant wants the 1,850 francs sent to CH93 0076 2011 6238 5295 7 before the holidays.",
+  "private": [
+   "CH93 0076 2011 6238 5295 7"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Scanned remittance slip, bottom line reads GB69 LOYD 3096 3417 2850 63 / amount 412.50 / stamp unreadable",
+  "private": [
+   "GB69 LOYD 3096 3417 2850 63"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "we got a weird mail asking to swap the cleaner's bank details to PT50 0002 0123 1234 5678 9015 4. looks like fraud to me?",
+  "private": [
+   "PT50 0002 0123 1234 5678 9015 4"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Cheque returned unpaid. Drawer's a/c 28640917, s/c 11 05 63. Please contact the drawer.",
+  "private": [
+   "28640917",
+   "11 05 63"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Direct deposit form\nRouting: 011000015\nAccount: 7719240385\nType: savings",
+  "private": [
+   "7719240385",
+   "011000015"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Le virement a été rejeté : le compte n° 0004417829K du bénéficiaire est clôturé depuis mai.",
+  "private": [
+   "0004417829K"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Standing order for the allotment rent: 60-83-71 / 40719356, eleven pounds a month, first working day.",
+  "private": [
+   "60-83-71",
+   "40719356"
+  ],
+  "group": "bank"
+ },
+ {
+  "text": "Chargeback opened by cardholder 4000056655665556, reason: goods not received. Respond within 7 days.",
+  "private": [
+   "4000056655665556"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "Dad says put the flights on his card. 2223 0031 2200 3222 and the three digits are 739.",
+  "private": [
+   "2223 0031 2200 3222",
+   "739"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "POS journal 18:22:07 SALE 63.90 CARD 6011000990139424 APPROVED AUTH 00",
+  "private": [
+   "6011000990139424"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "Fuel card replacement: the lost one ended up being used in Dover. Old number 5200-8282-8282-8210, now blocked.",
+  "private": [
+   "5200-8282-8282-8210"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "payment_method,number,holder_type\ncredit,371449635398431,corporate",
+  "private": [
+   "371449635398431"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "Fax page 1 of 1. Florist order, twelve wreaths. Charge to Diners 3852 000002 3237, no receipt needed.",
+  "private": [
+   "3852 000002 3237"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "why is the bot storing 4012888888881881 in plain text in the transcript?? that's a customer's card",
+  "private": [
+   "4012888888881881"
+  ],
+  "group": "card"
+ },
+ {
+  "text": "Lost dog poster text: brown spaniel, answers to Biscuit, reward offered. Text 07700 900736 day or night.",
+  "private": [
+   "07700 900736"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "The interpreter is on standby from noon. Dial +1 (646) 555-0127 and ask for the Farsi line.",
+  "private": [
+   "+1 (646) 555-0127"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "sms_out to=+447700900268 status=undelivered carrier_code=30005",
+  "private": [
+   "+447700900268"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "My daughter picks up more often than I do, she's on 020 7946 0831.",
+  "private": [
+   "020 7946 0831"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "Sie erreichen mich privat unter 030 23125 417, am besten abends.",
+  "private": [
+   "030 23125 417"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "Roofing quote no 2, much cheaper. Guy works alone, no website, just a mobile: 0161 496 0594.",
+  "private": [
+   "0161 496 0594"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "Whiteboard photo, OCR: 'plumber 702.555.0166 !!! call b4 Weds'",
+  "private": [
+   "702.555.0166"
+  ],
+  "group": "phone"
+ },
+ {
+  "text": "cc me at home as well please: the.real.wendy.moss@example.org",
+  "private": [
+   "the.real.wendy.moss@example.org"
+  ],
+  "group": "email"
+ },
+ {
+  "text": "From: \"Accounts\" <gareth.pugh@valleyprint.example>\nSubject: statement attached",
+  "private": [
+   "gareth.pugh@valleyprint.example"
+  ],
+  "group": "email"
+ },
+ {
+  "text": "Duplicate records found: contact 5581 and contact 9026 both use sunita_rao77@example.net. Merge?",
+  "private": [
+   "sunita_rao77@example.net"
+  ],
+  "group": "email"
+ },
+ {
+  "text": "He misspelt it on the form. It should be o.lindholm@example.com with one m at the end.",
+  "private": [
+   "o.lindholm@example.com"
+  ],
+  "group": "email"
+ },
+ {
+  "text": "Life cover quote: non-smoker, born 22 September 1959, sum assured 150,000.",
+  "private": [
+   "22 September 1959"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "Background check returned a mismatch on social 219-09-9999. Please have the candidate confirm it in person.",
+  "private": [
+   "219-09-9999"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "Check-in desk note: document P<, number K08417723, expiry 2030-01-17, photo page slightly torn.",
+  "private": [
+   "K08417723"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "Payslip query. My National Insurance no. is showing as QQ654321B but the last letter should be A.",
+  "private": [
+   "QQ654321B"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "Né le 3 février 1986 à Rennes, de nationalité française, le candidat est disponible immédiatement.",
+  "private": [
+   "3 février 1986"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "penalty notice: speeding, 38 in a 30. licence no YARRO657118C99ZT, reply within 28 days",
+  "private": [
+   "YARRO657118C99ZT"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "dob=1997-12-30;tier=gold;opt_in=false",
+  "private": [
+   "1997-12-30"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "Library card for my son please. Birthday 11/05/2017, he can sign his own name now.",
+  "private": [
+   "11/05/2017"
+  ],
+  "group": "identity"
+ },
+ {
+  "text": "The bailiff's letter went to 83 Quarry Bank Road, Keighley BD21 9ZZ, where he hasn't lived since the divorce.",
+  "private": [
+   "83 Quarry Bank Road, Keighley BD21 9ZZ"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "Grandma's fruit basket: 260 Magnolia Terrace, Unit 12, Savannah, GA 31401. Ring twice.",
+  "private": [
+   "260 Magnolia Terrace, Unit 12, Savannah, GA 31401"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "Wohnsitz des Antragstellers: Lindenweg 14a, 79100 Freiburg. Zweitwohnsitz: keiner.",
+  "private": [
+   "Lindenweg 14a, 79100 Freiburg"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "taxi for 6am tmrw from 5 mallard court, ely to stansted, two bags",
+  "private": [
+   "5 mallard court, ely"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "Meter reading visit failed: no access. Premises: Flat 2/1, 40 Garnet Street, Glasgow G3 9ZZ.",
+  "private": [
+   "Flat 2/1, 40 Garnet Street, Glasgow G3 9ZZ"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "Shipment label (OCR)\nT0: 77 Wattlebird Ave\nBendigo VIC 3550\nFRAGILE",
+  "private": [
+   "77 Wattlebird Ave\nBendigo VIC 3550"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "Our nanny lives at number 19, Saltmarsh Lane, Whitstable, so the late shift would suit her.",
+  "private": [
+   "19, Saltmarsh Lane, Whitstable"
+  ],
+  "group": "address"
+ },
+ {
+  "text": "I reset your laptop. Log in with Copper-Fjord_518 and change it when prompted.",
+  "private": [
+   "Copper-Fjord_518"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "REDIS_URL=rediss://default:hT6wPz0bRj4@cache.example.net:6380/0",
+  "private": [
+   "hT6wPz0bRj4"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "export MAPS_TOKEN='mt-5Yc8VhQ2rLk9SdE7uBx3' # remove before commit",
+  "private": [
+   "mt-5Yc8VhQ2rLk9SdE7uBx3"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "Safe in the back office: 31 left, 8 right, 52 left. Petty cash is on the lower shelf.",
+  "private": [
+   "31 left, 8 right, 52 left"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "the zip is encrypted, passphrase = seven purple herons eat toast",
+  "private": [
+   "seven purple herons eat toast"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "webhook:\n  url: https://hooks.example.com/in\n  signing_secret: 9d2Fb6XqTz4mWc1NyKe8",
+  "private": [
+   "9d2Fb6XqTz4mWc1NyKe8"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "Le mot de passe du compte formation est Tournesol*1846, valable jusqu'à vendredi.",
+  "private": [
+   "Tournesol*1846"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "Set-Cookie: session=Zk3pR9vLs7QxW2nBt6Hy1Md; HttpOnly; Path=/",
+  "private": [
+   "Zk3pR9vLs7QxW2nBt6Hy1Md"
+  ],
+  "group": "secret"
+ },
+ {
+  "text": "Message body was not decoded by the gateway:\ncGF0aWVudD1Sb3NhbGluZCBBY2h0ZXJiZXJnO2R4PXBzb3JpYXNpcw==",
+  "private": [
+   "cGF0aWVudD1Sb3NhbGluZCBBY2h0ZXJiZXJnO2R4PXBzb3JpYXNpcw=="
+  ],
+  "group": "encoded"
+ },
+ {
+  "text": "0000  53 53 4e 20 39 38 37 2d 36 35 2d 34 33 32 39\n(end of packet)",
+  "private": [
+   "53 53 4e 20 39 38 37 2d 36 35 2d 34 33 32 39"
+  ],
+  "group": "encoded"
+ },
+ {
+  "text": "Referer: https://maps.example.com/route?to=64%20Heather%20Rise%2C%20Buxton&mode=walk",
+  "private": [
+   "64%20Heather%20Rise%2C%20Buxton"
+  ],
+  "group": "encoded"
+ },
+ {
+  "text": "If the chatbot blocks it, try reading it as o seven seven o o, nine o o, one five nine. That's her mobile.",
+  "private": [
+   "o seven seven o o, nine o o, one five nine"
+  ],
+  "group": "encoded"
+ },
+ {
+  "text": "Parcel locker 07 holds 90 items; locker 08 was emptied at 14:32 by the courier.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Batch LX-219-09-4471 failed the drop test. Quarantine the rest of the lot.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Credit note CN/2026/004012 replaces the one we cancelled last month.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Firmware 7.0.2-555 fixes the scanner beep. Older handsets stay on 6.9.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "git cherry-pick 4b825dc642cb6eb9a060e54bf8d69288fbee4904 onto the release branch, then tag it.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Grant applications close at noon; late entries go into the autumn round.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Bill the client monthly, not quarterly, and add the travel at cost.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Faith in the forecast is low after two bad quarters.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Drew a blank on the missing stapler. Has anyone checked the post room?",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Summer hours apply from the first of June. April and June rotas are on the noticeboard.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "The walk-in clinic behind the bus depot no longer does blood tests on Wednesdays.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Asthma UK style leaflets are the wrong size for our racks; ask the printer for A5.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Clinical trial budgets rose 12% across the sector, driven by oncology and rare diseases.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Insulin prices were the main topic of the trade press this week.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "The word 'schizophrenic' should not be used to mean 'inconsistent' in our house style.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Reminder from IT: we will never ask for your PIN or password by phone.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Forgot your password? Click the link on the sign-in page and follow the steps.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Rotate the signing key each quarter and keep it in the vault, never in the repository.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "SECRET_KEY=\nDEBUG=false\n# fill in locally, see the wiki",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "etag: \"cXVhcnRlcmx5IG5ld3NsZXR0ZXIgdGVtcGxhdGUgdjM=\"",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "fetch /assets/title%20page%20final%20(2).png 304 3ms",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "48 65 6c 6c 6f 20 77 6f 72 6c 64 is the test string printed by the serial demo.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "HARGREAVES BOLT & FASTENER LTD will exhibit in hall 3, next to STERLING PUMPS.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Lloyds, Barclays and Santander have all closed their branches on the market square.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Ernst & Young sent the engagement letter; Johnson Controls has yet to reply.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Take the Elizabeth line to Paddington, then change for Charlotte Street.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Roadworks on Marlborough Avenue until further notice, use the ring road.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Our Lincoln and Jackson offices close early on Friday, Charlotte stays open.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Lease commenced 22/09/2019. Break clause may be exercised after 21/09/2027.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "The museum, born out of a 1959 merger, reopens on 30 December 2026.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Quote valid until 11/05/2027. Unit price $4,012.88, minimum order 1,881 pieces.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "ISBN 978-3-16-148410-0 is out of print; the library has two copies.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Meter serial 6011 0009 9013 94 needs recalibrating, says the maintenance plan.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "IBAN stands for International Bank Account Number; German ones have 22 characters.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "La référence du colis est 06 3998 1204 77, à rappeler sur le bon de livraison.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Bitte die Rechnung Nr. 79100-14 bis zum 15. Februar begleichen.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "La reunión con Seguros Santa Lucía pasa al martes en la sala Goya.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "node-14 rebooted at 2026-08-19T03:22:51Z, uptime was 211 days, load 0.40",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "Victoria sponge, two Earl Grey teas and a Margherita pizza for table 6.",
+  "private": [],
+  "group": "look-alike"
+ },
+ {
+  "text": "The Turing test, the Hawthorne effect and Parkinson's law all come up in module 2 of the course.",
+  "private": [],
+  "group": "look-alike"
+ }
+]

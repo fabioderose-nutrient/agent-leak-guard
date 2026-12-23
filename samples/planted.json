@@ -1,0 +1,122 @@
+[
+  {
+    "type": "PERSON",
+    "value": "Hannah Whitlock"
+  },
+  {
+    "type": "PERSON",
+    "value": "Dominic Farrow"
+  },
+  {
+    "type": "PERSON",
+    "value": "Eleanor Vance"
+  },
+  {
+    "type": "PERSON",
+    "value": "Marta Lindqvist"
+  },
+  {
+    "type": "PERSON",
+    "value": "Tom Okafor"
+  },
+  {
+    "type": "IBAN",
+    "value": "GB29 NWBK 6016 1331 9268 19"
+  },
+  {
+    "type": "ADDRESS",
+    "value": "48 Larkspur Road"
+  },
+  {
+    "type": "ADDRESS",
+    "value": "BS6 5QT"
+  },
+  {
+    "type": "PHONE",
+    "value": "07700 900417"
+  },
+  {
+    "type": "EMAIL",
+    "value": "hannah.whitlock@example.com"
+  },
+  {
+    "type": "SECRET",
+    "value": "Heron!Quay-7319"
+  },
+  {
+    "type": "SECRET",
+    "value": "sk_demo_9aF3kQ72LmXv81TzRb4N"
+  },
+  {
+    "type": "HEALTH",
+    "value": "epilepsy"
+  },
+  {
+    "type": "DATE_OF_BIRTH",
+    "value": "14 March 1991"
+  },
+  {
+    "type": "NATIONAL_ID",
+    "value": "JG 12 34 56 C"
+  },
+  {
+    "type": "ADDRESS",
+    "value": "7 Thistle Lane"
+  },
+  {
+    "type": "ADDRESS",
+    "value": "EX4 3PL"
+  },
+  {
+    "type": "EMAIL",
+    "value": "dominic.farrow@example.net"
+  },
+  {
+    "type": "PHONE",
+    "value": "7700 900862"
+  },
+  {
+    "type": "SALARY",
+    "value": "£27,400"
+  },
+  {
+    "type": "SORT_CODE",
+    "value": "20-45-53"
+  },
+  {
+    "type": "BANK_ACCOUNT",
+    "value": "73914628"
+  },
+  {
+    "type": "HEALTH",
+    "value": "severe peanut allergy"
+  },
+  {
+    "type": "PHONE",
+    "value": "07700 900233"
+  },
+  {
+    "type": "CREDIT_CARD",
+    "value": "4111 1111 1111 1111"
+  },
+  {
+    "type": "SECRET",
+    "value": "Mariner$Gate-8826"
+  },
+  {
+    "type": "SECRET",
+    "value": "Tidal-Basin-5502"
+  },
+  {
+    "type": "CREDIT_CARD",
+    "value": "5555 5555 5555 4444"
+  },
+  {
+    "type": "PERSON",
+    "value": "Oliver Trent"
+  },
+  {
+    "type": "SECRET",
+    "value": "Copper-Finch-2290"
+  }
+]

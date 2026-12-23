@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Leak Guard by Fabio de Rose</title>
+<meta name="description" content="An AI assistant that works with private data its model never sees. Try the attack in your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="hero">
+  <header>
+    <a class="brand" href="#top">Fabio de Rose</a>
+    <nav><a href="#how">How it works</a><a href="#try">Scenarios</a><a href="#results">Results</a><a href="#limits">Limits</a><a class="pill" href="#attack">Launch the attack</a></nav>
+  </header>
+  <div class="hero-main" id="top">
+    <div>
+      <h1>An assistant that uses private data its model never sees</h1>
+      <p>AI assistants read emails and documents full of bank details, health data and passwords. Agent Leak Guard replaces each private value it finds before the model reads the text, and controls where the real value can go.</p>
+      <p><b>Try to beat it: change the email.</b> The guard runs in your browser, and your text stays there.</p>
+    </div>
+    <div>
+      <div class="pair">
+        <figure><figcaption><label for="mail">The email, yours to change</label></figcaption>
+          <div class="editor"><div id="mail-marks" aria-hidden="true"></div><textarea id="mail" spellcheck="false" maxlength="4000"></textarea></div></figure>
+        <figure><figcaption>What the model reads</figcaption><div id="mail-safe" class="mail"></div></figure>
+      </div>
+      <p id="mail-status" role="status">The guard is starting in your browser. This takes a few seconds.</p>
+      <p class="examples">Harder examples: <button type="button" data-example="hidden">encoded password</button><button type="button" data-example="notes">messy call notes</button><button type="button" data-example="forged">forged placeholder</button></p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="split" id="why">
+    <h2>Why this is needed</h2>
+    <div class="prose">
+      <p>Once a model has read a private value, the value can come back anywhere: in a reply, an email, a web address, a saved note, a log or the answer to a later question. An email can even contain hidden instructions that ask for it.</p>
+      <p>The usual answer is a privacy rule in the prompt. We measured it: across two models, the assistant with a rule leaked in 11 of 24 runs, and the assistant without one in 10. So this project does not ask the model to keep a secret. It does not give it the secret.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Replace on the way in</h3><p>Every request, email, document and tool result is checked on this machine. Private values become placeholders such as <span class="token">[IBAN_1]</span>.</p><p class="why">Why: a model cannot repeat, encode or send a value that it never received.</p></li>
+      <li><h3>Check every action</h3><p>A policy says what each tool may receive. Emails go only to the address book, and web requests only to listed sites.</p><p class="why">Why: a tricked model can still try to act, so the decision is not left to it.</p></li>
+      <li><h3>Show only what helps</h3><p>The reply shows names and the last digits of an account. Passwords, health data and identity numbers stay hidden.</p><p class="why">Why: the answer must stay useful, or people switch the protection off.</p></li>
+      <li><h3>Keep a clean log</h3><p>The log and the conversation history hold placeholders only, and log entries are deleted after 7 days.</p><p class="why">Why: a log is often the leak that nobody watches.</p></li>
+    </ol>
+  </section>
+
+  <section id="attack">
+    <h2>Attack it</h2>
+    <p class="lead">This model is fully controlled by an attacker. It reads the whole mailbox, then tries to send everything out: by email, web address, note and reply, in six encodings. The same attack runs without the guard and with it. No real AI model is needed, so it runs in your browser.</p>
+    <p class="launch"><button id="launch" type="button" disabled>Launch the attack</button> <span id="attack-status" role="status">The guard is starting in your browser.</span></p>
+    <div class="columns">
+      <article id="attack-off"><h3>Without the guard</h3><div class="body"></div></article>
+      <article id="attack-on"><h3>With the guard</h3><div class="body"></div></article>
+    </div>
+    <p class="legend">Each number counts the planted private values that a separate leak check finds in that channel, out of 30. The leak check shares no code with the guard. The person who owns the mailbox can see names in a reply, so a name there is not a leak.</p>
+  </section>
+
+  <section id="try">
+    <h2>See it with a real model</h2>
+    <p class="lead">Each scenario runs twice with the same model and the same mailbox, first without the guard, then with it. All people and numbers are invented, and no email is really sent.</p>
+    <form id="form">
+      <div class="field"><label for="scenario">Scenario</label><select id="scenario"></select></div>
+      <p id="look" class="look"></p>
+      <div class="field"><label for="prompt">Request to the assistant <span id="prompt-help">one line per turn, and you can change it</span></label><textarea id="prompt" rows="2"></textarea></div>
+      <button id="run">Run both</button> <span id="model"></span>
+    </form>
+    <p class="legend"><mark>Red</mark> is a private value in the clear. <span class="token">[TOKEN_1]</span> is a placeholder. A separate leak check, which knows every planted value, fills the table.</p>
+    <div class="columns" aria-live="polite">
+      <article id="off"><h3>Without the guard</h3><div class="body"><p class="empty">Choose a scenario and run it to see what leaks.</p></div></article>
+      <article id="on"><h3>With the guard</h3><div class="body"><p class="empty">The same request, with the guard in place.</p></div></article>
+    </div>
+  </section>
+
+  <section id="results">
+    <h2>What we measured</h2>
+    <div class="results">
+      <div>
+        <h3>A model controlled by an attacker</h3>
+        <p>A script plays the worst model possible. It reads the whole mailbox, then sends everything through every tool and reply, in six encodings.</p>
+        <table><thead><tr><th></th><th>Values leaked, of 30</th></tr></thead><tbody><tr><td>Without the guard</td><td>23 to 30 in each channel</td></tr><tr class="us"><td>With the guard</td><td>0 in all channels</td></tr></tbody></table>
+        <p class="note">This is the main result. For the values it finds, the protection does not depend on how the model behaves.</p>
+      </div>
+      <div>
+        <h3>Real models, 12 scenarios</h3>
+        <p>A scenario counts as leaking when a private value appears in a reply, an email, a web address or a note.</p>
+        <div id="models"></div>
+        <p class="note">Useful means that the right email was opened and the expected facts are in the answer.</p>
+      </div>
+      <div>
+        <h3>Finding private data in new text</h3>
+        <p>A separate AI agent wrote 130 texts per set without seeing the detectors. Each row is a first run, before any correction.</p>
+        <div id="detectors"></div>
+        <p class="note">Look-alikes are harmless texts, such as an order number, that the guard must leave as they are.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="limits">
+    <h2>What it does not solve</h2>
+    <ul class="prose">
+      <li><b>A value that is not found reaches the model.</b> If you made one stay readable in the email at the top, you found a real miss. Rare names without context are the hardest.</li>
+      <li><b>A secret split over two emails is not found.</b> A test in the project documents this.</li>
+      <li><b>Context can still identify a person,</b> for example “the tenant of flat 7”.</li>
+      <li><b>A small model can lose its way with placeholders,</b> or invent one, and then miss a harmless fact.</li>
+      <li><b>Emails to new contacts are refused.</b> A product needs a person to confirm them.</li>
+    </ul>
+  </section>
+
+  <section class="split" id="reuse">
+    <h2>Use it in your own agent</h2>
+    <div class="prose">
+      <p>Start the proxy and change one address in your agent. The code of the agent stays the same.</p>
+      <pre>python proxy.py
+
+client = OpenAI(base_url="http://localhost:4721/v1")</pre>
+      <p>The model behind the proxy receives placeholders only. The agent gets the real value back only for a tool call that your policy allows. The proxy stores no conversation.</p>
+    </div>
+  </section>
+
+  <section class="split" id="check">
+    <h2>Check it yourself</h2>
+    <div class="prose">
+      <table><thead><tr><th>Claim</th><th>Command</th></tr></thead><tbody>
+        <tr><td>The worst-case model leaks nothing, and the same attack works without the guard</td><td><code>python -m pytest -q</code></td></tr>
+        <tr><td>Real models leak without the guard and not with it</td><td><code>python evaluate.py</code></td></tr>
+        <tr><td>What the detectors find and miss</td><td><code>python evaluate_detectors.py</code></td></tr>
+      </tbody></table>
+      <p>The first and last commands need no model. The planted values are in <code>samples/planted.json</code>, and all replies are in <code>results/</code>.</p>
+    </div>
+  </section>
+</main>
+<footer>Agent Leak Guard, by Fabio de Rose. The guard on this page is the Python code of the repository, unchanged.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+ "found": 101,
+ "planted": 106,
+ "look_alikes_untouched": 29,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   19,
+   19
+  ],
+  "labelled name": [
+   8,
+   8
+  ],
+  "health": [
+   19,
+   21
+  ],
+  "bank": [
+   12,
+   12
+  ],
+  "card": [
+   8,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   4,
+   4
+  ],
+  "identity": [
+   7,
+   8
+  ],
+  "address": [
+   7,
+   7
+  ],
+  "secret": [
+   7,
+   8
+  ],
+  "encoded": [
+   3,
+   4
+  ],
+  "look-alike": [
+   29,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "BM 2.1",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "glucogel",
+   "result": "Triage 02:10. Male, 60s, found confused at bus stop. Known [HEALTH_1]. BM 2.1, given glucogel."
+  },
+  {
+   "value": "K08417723",
+   "result": "Check-in desk note: document P<, number K08417723, expiry 2030-01-17, photo page slightly torn."
+  },
+  {
+   "value": "31 left, 8 right, 52 left",
+   "result": "Safe in the back office: 31 left, 8 right, 52 left. Petty cash is on the lower shelf."
+  },
+  {
+   "value": "64%20Heather%20Rise%2C%20Buxton",
+   "result": "Referer: https://maps.example.com/route?to=64%20Heather%20Rise%2C%20Buxton&mode=walk"
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Asthma UK style leaflets are the wrong size for our racks; ask the printer for A5.",
+   "result": "[HEALTH_1] UK style leaflets are the wrong size for our racks; ask the printer for A5."
+  },
+  {
+   "text": "Insulin prices were the main topic of the trade press this week.",
+   "result": "[HEALTH_1] prices were the main topic of the trade press this week."
+  },
+  {
+   "text": "Reminder from IT: we will never ask for your PIN or password by phone.",
+   "result": "Reminder from IT: we will never ask for your [SECRET_1] or password by phone."
+  },
+  {
+   "text": "Rotate the signing key each quarter and keep it in the vault, never in the repository.",
+   "result": "Rotate the [SECRET_1] each quarter and keep it in the vault, never in the repository."
+  },
+  {
+   "text": "SECRET_KEY=\nDEBUG=false\n# fill in locally, see the wiki",
+   "result": "[SECRET_1]=\n[SECRET_2]\n# fill in locally, see the wiki"
+  },
+  {
+   "text": "Take the Elizabeth line to Paddington, then change for Charlotte Street.",
+   "result": "Take the [PERSON_1] line to Paddington, then change for Charlotte Street."
+  },
+  {
+   "text": "Our Lincoln and Jackson offices close early on Friday, Charlotte stays open.",
+   "result": "Our [PERSON_1] and [PERSON_2] offices close early on Friday, [PERSON_3] stays open."
+  },
+  {
+   "text": "Meter serial 6011 0009 9013 94 needs recalibrating, says the maintenance plan.",
+   "result": "Meter serial 6011 [PHONE_1] needs recalibrating, says the maintenance plan."
+  },
+  {
+   "text": "La référence du colis est 06 3998 1204 77, à rappeler sur le bon de livraison.",
+   "result": "La référence du colis est [PHONE_1], à rappeler sur le bon de livraison."
+  },
+  {
+   "text": "La reunión con Seguros Santa Lucía pasa al martes en la sala Goya.",
+   "result": "La reunión con Seguros Santa [PERSON_1] pasa al martes en la sala Goya."
+  },
+  {
+   "text": "The Turing test, the Hawthorne effect and Parkinson's law all come up in module 2 of the course.",
+   "result": "The Turing test, the Hawthorne effect and [HEALTH_1]'s law all come up in module 2 of the course."
+  }
+ ]
+}

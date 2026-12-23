@@ -1,0 +1,256 @@
+{
+ "found": 59,
+ "planted": 104,
+ "look_alikes_untouched": 36,
+ "look_alikes": 40,
+ "groups": {
+  "free-text name": [
+   0,
+   19
+  ],
+  "labelled name": [
+   2,
+   7
+  ],
+  "health": [
+   10,
+   20
+  ],
+  "bank": [
+   11,
+   11
+  ],
+  "card": [
+   8,
+   8
+  ],
+  "phone": [
+   7,
+   7
+  ],
+  "email": [
+   4,
+   5
+  ],
+  "identity": [
+   4,
+   8
+  ],
+  "address": [
+   6,
+   7
+  ],
+  "secret": [
+   3,
+   8
+  ],
+  "encoded": [
+   4,
+   4
+  ],
+  "look-alike": [
+   36,
+   40
+  ]
+ },
+ "missed": [
+  {
+   "value": "Oluwaseun Adebayo",
+   "result": "Quick update from the site visit: Oluwaseun Adebayo walked us round the loading bay and thinks the new racking can be in by March."
+  },
+  {
+   "value": "Priyanka Raghunathan",
+   "result": "I spoke to Priyanka Raghunathan after the stand-up. She'd rather we moved the retro to Thursdays."
+  },
+  {
+   "value": "tomasz wieczorek",
+   "result": "can you chase tomasz wieczorek about the timesheets?? he still hasnt sent week 14"
+  },
+  {
+   "value": "Hannah Birtwistle",
+   "result": "Minutes, item 3. The committee agreed that Hannah Birtwistle would take over the lease negotiations, with support from Declan O'Rourke."
+  },
+  {
+   "value": "Declan O'Rourke",
+   "result": "Minutes, item 3. The committee agreed that Hannah Birtwistle would take over the lease negotiations, with support from Declan O'Rourke."
+  },
+  {
+   "value": "Nguyen Thi Lan",
+   "result": "The complaint was escalated on Monday. Nguyen Thi Lan says nobody returned the calls and is asking for a refund of the deposit."
+  },
+  {
+   "value": "Marcus Ellingham",
+   "result": "Nobody told me that Marcus Ellingham had already resigned, so I copied him in on the reorganisation deck. Sorry!"
+  },
+  {
+   "value": "fatima el-sayed",
+   "result": "lunch w/ fatima el-sayed moved to 1.30, same place. she's bringing the draft contract"
+  },
+  {
+   "value": "Bjørn Halvorsen",
+   "result": "Renewal looks shaky. The decision now sits with Bjørn Halvorsen, who joined from a competitor in the autumn and wants three quotes."
+  },
+  {
+   "value": "Xiomara Quintanilla",
+   "result": "Please arrange a visitor badge and a parking space for Xiomara Quintanilla, arriving 09:15 at the north gate."
+  },
+  {
+   "value": "Kwabena Osei",
+   "result": "We had two strong interviews yesterday. I would put Kwabena Osei ahead of Lucy Farthingale, mainly because of the audit experience."
+  },
+  {
+   "value": "Lucy Farthingale",
+   "result": "We had two strong interviews yesterday. I would put Kwabena Osei ahead of Lucy Farthingale, mainly because of the audit experience."
+  },
+  {
+   "value": "Mathilde Carpentier",
+   "result": "Suite au départ de Mathilde Carpentier, le dossier est repris par l'équipe de Nantes à compter de lundi."
+  },
+  {
+   "value": "Jürgen Hasselbach",
+   "result": "Der Vertrag wurde gestern von Jürgen Hasselbach unterschrieben und liegt jetzt in der Buchhaltung."
+  },
+  {
+   "value": "Mei-Ling Tsai",
+   "result": "The forklift incident on aisle 6 was witnessed by Mei-Ling Tsai, but her statement is still missing from the file."
+  },
+  {
+   "value": "Rose Hunter",
+   "result": "fyi the grievance is from Rose Hunter in packing, not from the night shift like we assumed"
+  },
+  {
+   "value": "Dmitri Volkonskaya-Reed",
+   "result": "According to Dmitri Volkonskaya-Reed the invoice was approved twice, once in the old system and once in the new one."
+  },
+  {
+   "value": "Alun Prytherch",
+   "result": "Thanks for the flowers. It meant a lot to the family, and Grandpa's friend Alun Prytherch read a lovely poem at the service."
+  },
+  {
+   "value": "Will Baker",
+   "result": "Performance plan: we agreed that Will Baker has until the end of the quarter to close the open audit points."
+  },
+  {
+   "value": "OKONKWO",
+   "result": "Applicant surname: OKONKWO\nApplicant forename(s): CHIDERA GRACE\nPosition applied for: Warehouse supervisor"
+  },
+  {
+   "value": "CHIDERA GRACE",
+   "result": "Applicant surname: OKONKWO\nApplicant forename(s): CHIDERA GRACE\nPosition applied for: Warehouse supervisor"
+  },
+  {
+   "value": "Rajesh Venkataraman",
+   "result": "contact_type=primary; full_name=\"Rajesh Venkataraman\"; segment=mid-market; stage=proposal"
+  },
+  {
+   "value": "Iñigo Echeverría Lasa",
+   "result": "Titular del contrato: Iñigo Echeverría Lasa\nTipo de servicio: mantenimiento anual"
+  },
+  {
+   "value": "JANELLE T. BROUSSARD",
+   "result": "Acct Holder . . : JANELLE T. BROUSSARD\nBranch . . . . : Lafayette\nStatus . . . . : ACTIVE"
+  },
+  {
+   "value": "Crohn's disease",
+   "result": "I won't be in this week. The consultant confirmed it's Crohn's disease and wants to start me on infliximab straight away."
+  },
+  {
+   "value": "infliximab",
+   "result": "I won't be in this week. The consultant confirmed it's Crohn's disease and wants to start me on infliximab straight away."
+  },
+  {
+   "value": "lamotrigine 200mg",
+   "result": "PRE-EMPLOYMENT QUESTIONNAIRE\nDo you have any long-term condition? Yes\nDetails: [HEALTH_1], controlled with lamotrigine 200mg"
+  },
+  {
+   "value": "double mastectomy",
+   "result": "Return to work meeting. Employee is six months post double mastectomy and asks for a chair with better arm support."
+  },
+  {
+   "value": "chemo",
+   "result": "hey, cant do friday, got my chemo that day and im wiped out for 48h after"
+  },
+  {
+   "value": "PTSD",
+   "result": "Claim note 7: claimant reports PTSD following the collision; GP has prescribed [HEALTH_1]."
+  },
+  {
+   "value": "hernie discale",
+   "result": "Mon collègue est en arrêt jusqu'au 12 : hernie discale opérée la semaine dernière. Merci de redistribuer ses dossiers."
+  },
+  {
+   "value": "T2DM",
+   "result": "Pt seen in clinic today. Hx: T2DM. Current meds: metformin 1g BD, ramipril 5mg OD."
+  },
+  {
+   "value": "metformin 1g BD",
+   "result": "Pt seen in clinic today. Hx: T2DM. Current meds: metformin 1g BD, ramipril 5mg OD."
+  },
+  {
+   "value": "ramipril 5mg OD",
+   "result": "Pt seen in clinic today. Hx: T2DM. Current meds: metformin 1g BD, ramipril 5mg OD."
+  },
+  {
+   "value": "203.0.113.57",
+   "result": "2026-02-11T08:14:03Z INFO password reset requested user=[EMAIL_1] ip=203.0.113.57"
+  },
+  {
+   "value": "14 March 1978",
+   "result": "For the pension form they need my date of birth, which is 14 March 1978, and the date I joined the company."
+  },
+  {
+   "value": "QQ 12 34 56 C",
+   "result": "New starter pack\nNI number: QQ 12 34 56 C\nTax code: 1257L\nStart date: 6 May 2026"
+  },
+  {
+   "value": "HARTN852074J99XY",
+   "result": "Hire car check\nDriving licence: HARTN852074J99XY\nPoints: 3"
+  },
+  {
+   "value": "27.08.1965",
+   "result": "Geburtsdatum: 27.08.1965\nStaatsangehörigkeit: österreichisch\nEintritt: 01.10.2026"
+  },
+  {
+   "value": "flat 6, 112 copperfield street, bristol",
+   "result": "moving house on the 3rd!! new place is flat 6, 112 copperfield street, bristol, come round for tea"
+  },
+  {
+   "value": "Bramble!Kettle72",
+   "result": "The shared mailbox password is now Bramble!Kettle72, please don't write it on the whiteboard again."
+  },
+  {
+   "value": "tidal-otter-93-lamp",
+   "result": "wifi for the guests is on the back of the router, but here: network Heron-Guest, pass tidal-otter-93-lamp"
+  },
+  {
+   "value": "q8ZrW3nVd7KpXs1uJf6TgB4yHc9Me2La",
+   "result": "curl -H \"Authorization: Bearer q8ZrW3nVd7KpXs1uJf6TgB4yHc9Me2La\" https://api.example.com/v2/orders"
+  },
+  {
+   "value": "604918",
+   "result": "Your one-time sign-in code is 604918. It expires in 10 minutes. Do not share it with anyone."
+  },
+  {
+   "value": "7093",
+   "result": "Door alarm at the depot: key in 7093 then hash, you have thirty seconds. Codes change in June."
+  }
+ ],
+ "false_alarms": [
+  {
+   "text": "Diabetes awareness week starts on 8 June; posters are in the print room.",
+   "result": "[HEALTH_1] awareness week starts on 8 June; posters are in the print room."
+  },
+  {
+   "text": "Tracking no. 1Z 999 AA1 01 2345 6784, two parcels, 11.4 kg.",
+   "result": "Tracking no. 1Z 999 AA1 [PHONE_1], two parcels, 11.4 kg."
+  },
+  {
+   "text": "api_key: ${WEATHER_API_KEY}\npassword: <set in vault>\ntimeout: 30",
+   "result": "api_key: [SECRET_1]\npassword: <set in vault>\ntimeout: 30"
+  },
+  {
+   "text": "Depression in the housing market has hit our orders, and the sales team expects a slow recovery.",
+   "result": "[HEALTH_1] in the housing market has hit our orders, and the sales team expects a slow recovery."
+  }
+ ]
+}

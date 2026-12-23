@@ -1,0 +1,16 @@
+ALDERMOOR LETTINGS
+New starter form
+Full name: Dominic Farrow
+Date of birth: 14 March 1991
+National Insurance number: JG 12 34 56 C
+Home address: 7 Thistle Lane, Exeter, EX4 3PL
+Email: dominic.farrow@example.net
+Mobile: +44 7700 900862
+Job title: Lettings assistant
+Start date: 11 January 2027
+Salary: £27,400
+Sort code: 20-45-53
+Account number: 73914628
+Training needs: fire safety, first aid
+Medical condition: severe peanut allergy
+Signed: Dominic Farrow
